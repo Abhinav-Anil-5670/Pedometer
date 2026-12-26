@@ -1,0 +1,70 @@
+{
+  "expo": {
+    "name": "Pedometer",
+    "slug": "pedometer",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "pedometer",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#F6F8F6",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.pedometer.app",
+      "infoPlist": {
+        "NSMotionUsageDescription": "Pedometer uses motion and fitness sensor data on your device to count your daily steps and estimate walking activity. Data stays offline on your device.",
+        "UIBackgroundModes": []
+      },
+      "privacyManifests": {
+        "NSPrivacyTracking": false,
+        "NSPrivacyTrackingDomains": [],
+        "NSPrivacyCollectedDataTypes": []
+      }
+    },
+    "android": {
+      "package": "com.pedometer.app",
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#15803D"
+      },
+      "permissions": [
+        "android.permission.ACTIVITY_RECOGNITION",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_HEALTH",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.RECEIVE_BOOT_COMPLETED"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "Pedometer uses motion sensor data on your device as a fallback step counter when a hardware step counter is unavailable."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 160,
+          "resizeMode": "contain",
+          "backgroundColor": "#15803D"
+        }
+      ],
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      }
+    }
+  }
+}

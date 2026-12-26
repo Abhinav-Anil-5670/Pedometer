@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+
+# Expo & generated exports
+.expo/
+.expo-shared/
+dist/
+web-build/
+coverage/
+*.jsbundle
+
+# Generated native app directories (keep local modules/*/android and modules/*/ios sources)
+/android/
+/ios/
+
+# Gradle, Kotlin, CMake & native build intermediates
+.gradle/
+.kotlin/
+.cxx/
+**/build/
+local.properties
+*.apk
+*.aab
+*.aar
+*.ipa
+*.hprof
+
+# Diagnostic recordings & exports
+/diagnostics/
+*diagnostic*.json
+*diagnostic*.csv
+pedometer-diagnostics*
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Signing credentials & keys
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+
+# Logs, OS & editor temporary files
+*.log
+.DS_Store
+*.orig.*
+*.tmp
+*.swp
+.idea/
+.vscode/
+
+# Python research laboratory artifacts & virtual environment
+research/.venv/
+research/**/__pycache__/
+research/**/.pytest_cache/
+research/datasets/raw/*
+!research/datasets/raw/.gitkeep
+research/datasets/processed/*
+!research/datasets/processed/.gitkeep
+research/outputs/*
+!research/outputs/.gitkeep
+*.pyc

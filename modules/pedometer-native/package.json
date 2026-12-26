@@ -1,0 +1,12 @@
+{
+  "name": "pedometer-native",
+  "version": "0.1.0",
+  "description": "Local Expo native pedometer module wrapping Android SensorManager (TYPE_STEP_COUNTER / TYPE_STEP_DETECTOR) with health foreground service support and iOS Core Motion CMPedometer.",
+  "main": "index.js",
+  "private": true,
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}
